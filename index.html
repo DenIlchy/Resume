@@ -119,6 +119,12 @@
     .tag:hover { color: var(--text); border-color: var(--accent-3); }
 
     /* Projects */
+    .project-card {
+      background-image: linear-gradient(rgba(13, 17, 23, .88), rgba(13, 17, 23, .94)), var(--project-bg);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
     .proj-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
     .proj-title { font-family: var(--mono); font-size: 19px; font-weight: 700; color: var(--text); }
     .proj-title::before { content: "~/"; color: var(--accent); }
@@ -308,7 +314,7 @@
     <section id="projects">
       <div class="section-title">Projects</div>
       <div class="grid">
-        <div class="card">
+        <div class="card project-card" style="--project-bg: url('assets/StoneBound/BG.png');">
           <div class="proj-head">
             <div>
               <div class="proj-title">StoneBound</div>
@@ -336,7 +342,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card project-card" style="--project-bg: url('assets/SirLanceAlot/BG.png');">
           <div class="proj-head">
             <div>
               <div class="proj-title">Sir Lance-a-Lot</div>
@@ -365,7 +371,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card project-card" style="--project-bg: url('assets/BllindedByRoses/BG.jpeg');">
           <div class="proj-head">
             <div>
               <div class="proj-title">Blinded by Roses</div>
@@ -391,6 +397,34 @@
           <div class="tools-label">Technologies</div>
           <div class="proj-tools">
             <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">PowerQuest (Powerhoof)</span><span class="tag">Point-and-Click Systems</span><span class="tag">Asset pipeline</span>
+          </div>
+        </div>
+
+        <div class="card project-card" style="--project-bg: url('assets/DrawnDefenders/BG.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Drawn Defenders</div>
+              <div class="proj-sub">Game Design &amp; Development · Tech Lead &amp; Art Tech</div>
+            </div>
+          </div>
+          <p class="proj-desc">
+            A Unity game project where I lead core mechanics development while contributing to the visual presentation,
+            UI design, animation, and ongoing game-feel improvements.
+          </p>
+          <ul class="proj-bullets">
+            <li>Led the development of the project's complete core mechanics system as Tech Lead.</li>
+            <li>Designed the game's UI and contributed as Art Tech.</li>
+            <li>Created simple animations to support gameplay feedback and presentation.</li>
+            <li>Currently adding game-feel polish and "juice" to make interactions more responsive and satisfying.</li>
+          </ul>
+          <div class="proj-media" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154343.png" alt="Drawn Defenders screenshot 2" loading="lazy" /></div>
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154400.png" alt="Drawn Defenders screenshot 3" loading="lazy" /></div>
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154731.png" alt="Drawn Defenders screenshot 4" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">Unity MCP / AI-assisted development</span><span class="tag">2D NavMesh</span><span class="tag">Special unit behavior</span><span class="tag">Particle System</span><span class="tag">Event System</span>
           </div>
         </div>
       </div>
