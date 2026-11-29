@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Denis Ilchenko</title>
+  <meta name="description" content="Denis Ilchenko — Game Developer based in Tel Aviv. Unity, C#, gameplay systems, UX/UI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="wrap">
+      <a class="nav-brand" href="index.html"><span class="prompt">denis@portfolio</span>:~$</a>
+      <div class="nav-links">
+        <a href="index.html">home</a>
+        <a href="projects.html" class="active">projects</a>
+        <a href="index.html#github">github</a>
+        <a href="Denis_Ilchenko_Resume.pdf" download>resume</a>
+        <a href="mailto:deni.devince@gmail.com">contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-intro">
+    <div class="wrap">
+      <div class="terminal">
+        <div class="term-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="term-title">denis@portfolio: ~/projects</span>
+        </div>
+        <div class="term-body">
+          <p class="term-line"><span class="prompt">denis@portfolio</span>:<span class="path">~/projects</span>$ ls -la</p>
+          <p class="term-line"><span class="comment">// 6 projects found — game jams, personal &amp; group work</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="projects">
+      <div class="grid">
+        <div class="card project-card" id="dagma" style="background-image: url('assets/DAGMA/BG.jpeg');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">DAGMA</div>
+              <div class="proj-sub">GMTK Game Jam 2026 · Developer &amp; Designer</div>
+            </div>
+            <a class="proj-link" href="https://stikst.itch.io/dagma" target="_blank" rel="noopener">► Play on itch.io</a>
+          </div>
+          <p class="proj-desc">
+            A fast-paced "Red Light, Green Light"-style racing game built in Unity in 96 hours. As gameplay developer,
+            designed the core game logic for both the player and AI rivals, plus the entire user interface.
+          </p>
+          <ul class="proj-bullets">
+            <li>Designed the core game logic and flow for player and AI rival racers.</li>
+            <li>Established the game's rules and balanced gameplay for a fun, competitive experience.</li>
+            <li>Designed and implemented the entire UI, keeping it clear, intuitive, and visually consistent.</li>
+            <li>Used Cinemachine for streamlined camera control and Unity MCP / AI-assisted tools to ship within the 96-hour jam.</li>
+          </ul>
+          <div class="proj-media" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="shot"><img src="assets/DAGMA/Screenshot1.png" alt="DAGMA screenshot 1" loading="lazy" /></div>
+            <div class="shot"><img src="assets/DAGMA/Screenshot2.png" alt="DAGMA screenshot 2" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Cinemachine</span><span class="tag">Unity MCP / AI-assisted development</span><span class="tag">UI Design</span><span class="tag">Gameplay Balancing</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="stonebound" style="background-image: url('assets/StoneBound/BG.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">StoneBound</div>
+              <div class="proj-sub">Personal Project · Sole Developer</div>
+            </div>
+            <a class="proj-link" href="https://accessd3nied.itch.io/stonebound" target="_blank" rel="noopener">► Play on itch.io</a>
+          </div>
+          <p class="proj-desc">
+            First personal Unity project: a 2D puzzle-platformer where players swap between two characters with
+            contrasting abilities. Built end-to-end as the sole developer.
+          </p>
+          <ul class="proj-bullets">
+            <li>Developed a two-character switching system with distinct abilities.</li>
+            <li>Implemented coyote-time movement for responsive platforming.</li>
+            <li>Built a simple in-game UI / HUD layer from scratch.</li>
+            <li>Handled all gameplay logic, scene flow, and playtesting solo.</li>
+          </ul>
+          <div class="proj-media" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="shot"><img src="assets/StoneBound/Screenshot%202026-06-07%20172546.png" alt="StoneBound screenshot 1" loading="lazy" /></div>
+            <div class="shot"><img src="assets/StoneBound/Screenshot%202026-06-07%20172731.png" alt="StoneBound screenshot 2" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">UI Systems</span><span class="tag">Coyote-time movement</span><span class="tag">Character switching</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="sir-lance-a-lot" style="background-image: url('assets/SirLanceAlot/BG.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Sir Lance-a-Lot</div>
+              <div class="proj-sub">Global Game Jam 2025 · UI Designer · Team of 7</div>
+            </div>
+            <a class="proj-link" href="https://accessd3nied.itch.io/ggh2026-ggjousting" target="_blank" rel="noopener">► Play on itch.io</a>
+          </div>
+          <p class="proj-desc">
+            2D action jousting arena game built in Unity during Global Game Jam with a 7-person team — my first project
+            using Git for team version control. Shipped a playable build in 48 hours.
+          </p>
+          <ul class="proj-bullets">
+            <li>Designed and implemented the game's UI as the dedicated UI Designer.</li>
+            <li>Sourced suitable ready-made UI assets and integrated them into the project.</li>
+            <li>Collaborated in a 7-person team using Git for version control.</li>
+            <li>Helped ship a complete, playable game within the 48-hour jam.</li>
+          </ul>
+          <div class="proj-media">
+            <div class="shot"><img src="assets/SirLanceAlot/Screenshot%202026-06-07%20172020.png" alt="Sir Lance-a-Lot screenshot 1" loading="lazy" /></div>
+            <div class="shot"><img src="assets/SirLanceAlot/Screenshot%202026-06-07%20172138.png" alt="Sir Lance-a-Lot screenshot 2" loading="lazy" /></div>
+            <div class="shot"><img src="assets/SirLanceAlot/Screenshot%202026-06-07%20172148.png" alt="Sir Lance-a-Lot screenshot 3" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Git</span><span class="tag">UI / UX Design</span><span class="tag">Team collaboration</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="blinded-by-roses" style="background-image: url('assets/BllindedByRoses/BG.jpeg');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Blinded by Roses</div>
+              <div class="proj-sub">Group Project · Development &amp; Asset Pipeline</div>
+            </div>
+            <a class="proj-link" href="https://accessd3nied.itch.io/blinded-by-rose" target="_blank" rel="noopener">► Play on itch.io</a>
+          </div>
+          <p class="proj-desc">
+            2D point-and-click adventure built in Unity using the PowerQuest pack (by Powerhoof). A group project focused
+            on learning a third-party framework and managing the asset pipeline.
+          </p>
+          <ul class="proj-bullets">
+            <li>Learned and applied the PowerQuest point-and-click workflow in Unity.</li>
+            <li>Managed the asset pipeline and integration across the team.</li>
+            <li>Implemented scenes and interactions within the PowerQuest framework.</li>
+            <li>Coordinated development as part of a group project.</li>
+          </ul>
+          <div class="proj-media">
+            <div class="shot"><img src="assets/BllindedByRoses/Screenshot%202026-06-07%20173040.png" alt="Blinded by Roses screenshot 1" loading="lazy" /></div>
+            <div class="shot"><img src="assets/BllindedByRoses/Screenshot%202026-06-07%20173057.png" alt="Blinded by Roses screenshot 2" loading="lazy" /></div>
+            <div class="shot"><img src="assets/BllindedByRoses/Screenshot%202026-06-07%20173126.png" alt="Blinded by Roses screenshot 3" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">PowerQuest (Powerhoof)</span><span class="tag">Point-and-Click Systems</span><span class="tag">Asset pipeline</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="drawn-defenders" style="background-image: url('assets/DrawnDefenders/BG.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Drawn Defenders</div>
+              <div class="proj-sub">Game Design &amp; Development · Tech Lead &amp; Art Tech</div>
+            </div>
+          </div>
+          <p class="proj-desc">
+            A town-building and defense RTS with UI-driven mechanics built around infinite enemy waves. Players construct
+            8 different buildings, recruit 4 units with unique mechanics, and defend against 3 enemy types.
+          </p>
+          <ul class="proj-bullets">
+            <li>Led the development of the project's complete core mechanics system as Tech Lead.</li>
+            <li>Designed the game's UI and contributed as Art Tech.</li>
+            <li>Created simple animations to support gameplay feedback and presentation.</li>
+            <li>Currently adding game-feel polish and "juice" to make interactions more responsive and satisfying.</li>
+          </ul>
+          <div class="proj-media" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154343.png" alt="Drawn Defenders screenshot 2" loading="lazy" /></div>
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154400.png" alt="Drawn Defenders screenshot 3" loading="lazy" /></div>
+            <div class="shot"><img src="assets/DrawnDefenders/Screenshot%202026-07-15%20154731.png" alt="Drawn Defenders screenshot 4" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">Unity MCP / AI-assisted development</span><span class="tag">2D NavMesh</span><span class="tag">Special unit behavior</span><span class="tag">Particle System</span><span class="tag">Event System</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="rangers-hideout" style="background-image: url('assets/Ranger`s%20Hideout/BG.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Ranger's Hideout</div>
+              <div class="proj-sub">Solo Creator · Art &amp; Development</div>
+            </div>
+            <a class="proj-link" href="https://accessd3nied.itch.io/hidden-object-chuck-norris" target="_blank" rel="noopener">► Play on itch.io</a>
+          </div>
+          <p class="proj-desc">
+            A Chuck Norris-themed hidden-object game where players explore the Ranger's Hideout and find themed items.
+          </p>
+          <ul class="proj-bullets">
+            <li>Created the project's art assets independently, with AI-assisted finishing.</li>
+            <li>Built the game's interface and hidden-object interactions using Unity UI elements.</li>
+          </ul>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity</span><span class="tag">Unity MCP</span><span class="tag">Figma</span><span class="tag">UI Creation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-more"><a class="btn btn-ghost" href="index.html">← back to home</a></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span class="comment">// Denis Ilchenko — Game Developer — Tel Aviv, Israel</span><br />
+      <span class="comment">// hand-coded in HTML &amp; CSS — no templates</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <span class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</span>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
