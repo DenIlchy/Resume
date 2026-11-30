@@ -50,7 +50,7 @@
             <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.2a1 1 0 0 1 1-1h3.4l1.4 1.6h6.6a1 1 0 0 1 1 1v5.8a1 1 0 0 1-1 1H2.8a1 1 0 0 1-1-1V4.2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
             Assets <span class="crumb-sep">›</span> Projects
           </div>
-          <p class="crumb-sub">6 projects — game jams, personal &amp; group work</p>
+          <p class="crumb-sub">7 projects — game jams, personal &amp; group work</p>
         </div>
       </div>
     </div>
@@ -219,6 +219,36 @@
           <div class="tools-label">Technologies</div>
           <div class="proj-tools">
             <span class="tag">Unity</span><span class="tag">Unity MCP</span><span class="tag">Figma</span><span class="tag">UI Creation</span>
+          </div>
+        </div>
+
+        <div class="card project-card" id="code-inspector" style="background-image: url('assets/CodeInspector/Screenshot1.png');">
+          <div class="proj-head">
+            <div>
+              <div class="proj-title">Unity Code Inspector</div>
+              <div class="proj-sub">Personal Project · Editor Tool Developer</div>
+            </div>
+            <a class="proj-link" href="https://github.com/DenIlchy/Unity-Code-Inspector" target="_blank" rel="noopener">► View on GitHub</a>
+          </div>
+          <p class="proj-desc">
+            A Unity 6 editor tool that turns a project's scripts and scenes into an interactive graph. It shows how
+            scripts connect through references, method calls, events and triggers. You can watch them run live in Play
+            Mode and tweak their parameters from the graph. It installs as a package, with no third-party dependencies.
+          </p>
+          <div class="tools-label">How it works</div>
+          <ul class="proj-bullets">
+            <li><b>Architecture view</b>: scans the project's assemblies with reflection and raw IL decoding to find method calls, field references, GetComponent lookups, inheritance and C# event subscriptions between scripts.</li>
+            <li><b>Scene view</b>: scans open scenes and draws real object-to-object links, such as serialized references, UnityEvent bindings and Unity messages. Uncertain links (SendMessage, singletons, virtual calls) appear as dashed lines.</li>
+            <li><b>Live view</b>: in Play Mode, temporary runtime probes make nodes pulse when values change. UnityEvent edges flash with fire counters, and trigger/collision contacts show up as temporary edges.</li>
+            <li><b>Parameter tweaking</b>: a side panel shows the full Inspector for any selected node. Play Mode changes are logged and can be kept or reverted when you exit Play Mode.</li>
+            <li>Badges on each node flag Update loops, triggers, Rigidbodies and broken UnityEvent references, so you can spot issues at a glance.</li>
+          </ul>
+          <div class="proj-media" style="grid-template-columns: 1fr;">
+            <div class="shot"><img src="assets/CodeInspector/Screenshot1.png" alt="Unity Code Inspector scene graph with parameter panel" loading="lazy" /></div>
+          </div>
+          <div class="tools-label">Technologies</div>
+          <div class="proj-tools">
+            <span class="tag">Unity 6</span><span class="tag">C#</span><span class="tag">Editor Tooling</span><span class="tag">UI Toolkit</span><span class="tag">Reflection &amp; IL Analysis</span><span class="tag">Unity Package Manager</span>
           </div>
         </div>
       </div>
