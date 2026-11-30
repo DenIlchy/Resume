@@ -7,33 +7,50 @@
   <meta name="description" content="Denis Ilchenko — Game Developer based in Tel Aviv. Unity, C#, gameplay systems, UX/UI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <nav class="site-nav">
-    <div class="wrap">
-      <a class="nav-brand" href="index.html"><span class="prompt">denis@portfolio</span>:~$</a>
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="index.html">
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 14 4.7 8 7.9 2 4.7z" fill="currentColor"/><path d="M2 5.7 8 8.9v5.6L2 11.3z" fill="currentColor"/><path d="M14 5.7 8 8.9v5.6l6-3.2z" fill="currentColor"/></svg>
+        Denis Ilchenko
+      </a>
+      <div class="play-controls" aria-hidden="true">
+        <a class="pc-btn" href="projects.html" title="Play"><svg viewBox="0 0 16 16"><path d="M5 3.4v9.2L12.7 8 5 3.4z" fill="currentColor"/></svg></a>
+        <span class="pc-btn" title="Pause"><svg viewBox="0 0 16 16"><path d="M5 3.5h2.1v9H5zM8.9 3.5H11v9H8.9z" fill="currentColor"/></svg></span>
+        <span class="pc-btn" title="Step"><svg viewBox="0 0 16 16"><path d="M4 3.5h2v9H4zM13 8 7.5 12V4z" fill="currentColor"/></svg></span>
+      </div>
       <div class="nav-links">
-        <a href="index.html">home</a>
-        <a href="projects.html" class="active">projects</a>
-        <a href="index.html#github">github</a>
-        <a href="Denis_Ilchenko_Resume.pdf" download>resume</a>
-        <a href="mailto:deni.devince@gmail.com">contact</a>
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="index.html#github">GitHub</a>
+        <a href="Denis_Ilchenko_Resume.pdf" download>Resume</a>
+        <a href="mailto:deni.devince@gmail.com">Contact</a>
       </div>
     </div>
   </nav>
 
   <header class="page-intro">
     <div class="wrap">
-      <div class="terminal">
-        <div class="term-bar">
-          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-          <span class="term-title">denis@portfolio: ~/projects</span>
+      <div class="window">
+        <div class="window-tabs">
+          <span class="tab active">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.2a1 1 0 0 1 1-1h3.4l1.4 1.6h6.6a1 1 0 0 1 1 1v5.8a1 1 0 0 1-1 1H2.8a1 1 0 0 1-1-1V4.2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            Project
+          </span>
+          <span class="tab-tools" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 16 16"><rect x="4" y="7" width="8" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 7V5.4a2 2 0 0 1 4 0V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            <svg class="ico" viewBox="0 0 16 16"><circle cx="8" cy="3.6" r="1.2" fill="currentColor"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="8" cy="12.4" r="1.2" fill="currentColor"/></svg>
+          </span>
         </div>
-        <div class="term-body">
-          <p class="term-line"><span class="prompt">denis@portfolio</span>:<span class="path">~/projects</span>$ ls -la</p>
-          <p class="term-line"><span class="comment">// 6 projects found — game jams, personal &amp; group work</span></p>
+        <div class="window-body">
+          <div class="breadcrumb">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 4.2a1 1 0 0 1 1-1h3.4l1.4 1.6h6.6a1 1 0 0 1 1 1v5.8a1 1 0 0 1-1 1H2.8a1 1 0 0 1-1-1V4.2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            Assets <span class="crumb-sep">›</span> Projects
+          </div>
+          <p class="crumb-sub">6 projects — game jams, personal &amp; group work</p>
         </div>
       </div>
     </div>
@@ -207,15 +224,8 @@
       </div>
     </section>
 
-    <div class="section-more"><a class="btn btn-ghost" href="index.html">← back to home</a></div>
+    <div class="section-more"><a class="btn btn-ghost" href="index.html">← Back to home</a></div>
   </main>
-
-  <footer>
-    <div class="wrap">
-      <span class="comment">// Denis Ilchenko — Game Developer — Tel Aviv, Israel</span><br />
-      <span class="comment">// hand-coded in HTML &amp; CSS — no templates</span>
-    </div>
-  </footer>
 
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <span class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</span>
