@@ -349,3 +349,33 @@
       .go-head { flex-wrap: wrap; }
     }
     @media (max-width: 520px) { .featured-grid { grid-template-columns: 1fr; } }
+
+    /* Play controls as buttons */
+    button.pc-btn { border: 0; background: transparent; cursor: pointer; font: inherit; padding: 0; }
+    .pc-btn.active { background: var(--accent); color: #fff; }
+
+    /* Snake game overlay */
+    .game-modal {
+      position: fixed; inset: 0; z-index: 1000; display: none;
+      align-items: center; justify-content: center; padding: 24px;
+      background: rgba(25,25,25,.92); backdrop-filter: blur(4px);
+    }
+    .game-modal.open { display: flex; }
+    .game-window { width: auto; max-width: 100%; }
+    .game-close {
+      border: 0; background: transparent; cursor: pointer; font: inherit;
+      color: var(--muted); font-size: 16px; line-height: 1; padding: 0 2px;
+    }
+    .game-close:hover { color: #fff; }
+    .game-body { padding: 14px 16px 16px; display: grid; gap: 10px; justify-items: center; }
+    .game-hud {
+      display: flex; justify-content: space-between; width: 100%;
+      font-family: 'Press Start 2P', monospace; font-size: 10px; color: var(--muted);
+    }
+    .game-hud b { color: var(--text); font-weight: 400; }
+    .game-body canvas {
+      display: block; image-rendering: pixelated;
+      width: min(90vw, 70vh); height: auto;
+      border: 1px solid var(--border); border-radius: var(--radius);
+      background: var(--bg);
+    }

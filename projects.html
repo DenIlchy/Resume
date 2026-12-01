@@ -7,7 +7,7 @@
   <meta name="description" content="Denis Ilchenko — Game Developer based in Tel Aviv. Unity, C#, gameplay systems, UX/UI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
@@ -17,10 +17,10 @@
         <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 14 4.7 8 7.9 2 4.7z" fill="currentColor"/><path d="M2 5.7 8 8.9v5.6L2 11.3z" fill="currentColor"/><path d="M14 5.7 8 8.9v5.6l6-3.2z" fill="currentColor"/></svg>
         Denis Ilchenko
       </a>
-      <div class="play-controls" aria-hidden="true">
-        <a class="pc-btn" href="projects.html" title="Play"><svg viewBox="0 0 16 16"><path d="M5 3.4v9.2L12.7 8 5 3.4z" fill="currentColor"/></svg></a>
-        <span class="pc-btn" title="Pause"><svg viewBox="0 0 16 16"><path d="M5 3.5h2.1v9H5zM8.9 3.5H11v9H8.9z" fill="currentColor"/></svg></span>
-        <span class="pc-btn" title="Step"><svg viewBox="0 0 16 16"><path d="M4 3.5h2v9H4zM13 8 7.5 12V4z" fill="currentColor"/></svg></span>
+      <div class="play-controls">
+        <button type="button" class="pc-btn" id="pcPlay" aria-label="Play" title="Play"><svg viewBox="0 0 16 16"><path d="M5 3.4v9.2L12.7 8 5 3.4z" fill="currentColor"/></svg></button>
+        <button type="button" class="pc-btn" id="pcPause" aria-label="Pause" title="Pause"><svg viewBox="0 0 16 16"><path d="M5 3.5h2.1v9H5zM8.9 3.5H11v9H8.9z" fill="currentColor"/></svg></button>
+        <button type="button" class="pc-btn" id="pcStep" aria-label="Step" title="Step"><svg viewBox="0 0 16 16"><path d="M4 3.5h2v9H4zM13 8 7.5 12V4z" fill="currentColor"/></svg></button>
       </div>
       <div class="nav-links">
         <a href="index.html">Home</a>
@@ -263,5 +263,6 @@
   </div>
 
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/snake.js" defer></script>
 </body>
 </html>
