@@ -1,10 +1,10 @@
 (function () {
   var GAMES = [
-    { name: 'Blinded by Roses', src: 'assets/games/BlindedByRoses/index.html' },
-    { name: 'Drawn Defenders', src: 'assets/games/DrawnDefenders/index.html' },
-    { name: 'StoneBound', src: 'assets/games/StoneBound/index.html' }
+    { name: 'Blinded by Roses', src: 'assets/games/BlindedByRoses/index.html', ratio: 1.6 },
+    { name: 'Drawn Defenders', src: 'assets/games/DrawnDefenders/index.html', ratio: 16 / 9 },
+    { name: 'StoneBound', src: 'assets/games/StoneBound/index.html', ratio: 1.6 }
   ];
-  var modal, bodyEl, tabEl, frame;
+  var modal, bodyEl, tabEl, frame, gamePlay;
   var pcPlay = document.getElementById('pcPlay');
   var pcPause = document.getElementById('pcPause');
   var pcStep = document.getElementById('pcStep');
@@ -25,6 +25,11 @@
             '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.4v9.2L12.7 8 5 3.4z" fill="currentColor"/></svg>' +
             'Game' +
           '</span>' +
+          '<div class="play-controls game-controls">' +
+            '<button type="button" class="pc-btn" id="gamePlay" aria-label="Play" title="Play"><svg viewBox="0 0 16 16"><path d="M5 3.4v9.2L12.7 8 5 3.4z" fill="currentColor"/></svg></button>' +
+            '<button type="button" class="pc-btn" id="gamePause" aria-label="Pause" title="Pause"><svg viewBox="0 0 16 16"><path d="M5 3.5h2.1v9H5zM8.9 3.5H11v9H8.9z" fill="currentColor"/></svg></button>' +
+            '<button type="button" class="pc-btn" id="gameStep" aria-label="Step" title="Step"><svg viewBox="0 0 16 16"><path d="M4 3.5h2v9H4zM13 8 7.5 12V4z" fill="currentColor"/></svg></button>' +
+          '</div>' +
           '<span class="tab-tools">' +
             '<button type="button" class="game-close" id="gameClose" aria-label="Close">&times;</button>' +
           '</span>' +
@@ -34,7 +39,11 @@
     document.body.appendChild(modal);
     tabEl = modal.querySelector('.tab.active');
     bodyEl = modal.querySelector('.game-body');
+    gamePlay = document.getElementById('gamePlay');
     document.getElementById('gameClose').addEventListener('click', close);
+    gamePlay.addEventListener('click', onPlay);
+    document.getElementById('gamePause').addEventListener('click', onPause);
+    document.getElementById('gameStep').addEventListener('click', onStep);
   }
 
   function pickRandom(exclude) {
@@ -52,6 +61,7 @@
     frame.className = 'game-frame';
     frame.setAttribute('allow', 'fullscreen; autoplay');
     frame.setAttribute('allowfullscreen', '');
+    frame.style.setProperty('--ar', GAMES[i].ratio);
     frame.addEventListener('load', function () {
       try { frame.contentWindow.focus(); } catch (e) {}
     });
@@ -66,6 +76,7 @@
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
     pcPlay.classList.add('active');
+    gamePlay.classList.add('active');
     load(pickRandom(-1));
   }
 
@@ -78,18 +89,23 @@
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     pcPlay.classList.remove('active');
+    gamePlay.classList.remove('active');
   }
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') close();
   });
 
-  pcPlay.addEventListener('click', function () { open(); });
-  pcPause.addEventListener('click', function () { close(); });
-  pcStep.addEventListener('click', function () {
+  function onPlay() { open(); }
+  function onPause() { close(); }
+  function onStep() {
     if (!isOpen) { open(); return; }
     load(pickRandom(current));
-  });
+  }
+
+  pcPlay.addEventListener('click', onPlay);
+  pcPause.addEventListener('click', onPause);
+  pcStep.addEventListener('click', onStep);
 
   inject();
 })();

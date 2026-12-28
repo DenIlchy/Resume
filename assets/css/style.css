@@ -367,9 +367,11 @@
       color: var(--muted); font-size: 16px; line-height: 1; padding: 0 2px;
     }
     .game-close:hover { color: #fff; }
-    .game-body { padding: 0; display: block; }
+    .game-controls { margin: 0 auto; padding-bottom: 6px; align-self: center; }
+    .game-body { padding: 12px; display: block; background: #191919; }
     .game-frame {
+      --ar: 1.6;
       display: block; border: 0;
-      width: min(92vw, calc((90vh - 40px) * 1.6));
-      aspect-ratio: 16 / 10; background: #191919;
+      width: min(calc(92vw - 24px), calc((90vh - 64px) * var(--ar)));
+      aspect-ratio: var(--ar); background: #191919;
     }
