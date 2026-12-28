@@ -4,12 +4,6 @@
     { name: 'Drawn Defenders', src: 'assets/games/DrawnDefenders/index.html' },
     { name: 'StoneBound', src: 'assets/games/StoneBound/index.html' }
   ];
-  var FRAME_CSS =
-    'body{margin:0;overflow:hidden;background:#191919}' +
-    '#unity-container{position:fixed!important;inset:0;transform:none!important;width:100%;height:100%}' +
-    '#unity-canvas{width:100%!important;height:100%!important;display:block}' +
-    '#unity-footer{display:none}';
-
   var modal, bodyEl, tabEl, frame;
   var pcPlay = document.getElementById('pcPlay');
   var pcPause = document.getElementById('pcPause');
@@ -59,11 +53,6 @@
     frame.setAttribute('allow', 'fullscreen; autoplay');
     frame.setAttribute('allowfullscreen', '');
     frame.addEventListener('load', function () {
-      try {
-        var style = frame.contentDocument.createElement('style');
-        style.textContent = FRAME_CSS;
-        frame.contentDocument.head.appendChild(style);
-      } catch (e) {}
       try { frame.contentWindow.focus(); } catch (e) {}
     });
     bodyEl.appendChild(frame);
