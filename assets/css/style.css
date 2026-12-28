@@ -354,7 +354,7 @@
     button.pc-btn { border: 0; background: transparent; cursor: pointer; font: inherit; padding: 0; }
     .pc-btn.active { background: var(--accent); color: #fff; }
 
-    /* Snake game overlay */
+    /* Game overlay */
     .game-modal {
       position: fixed; inset: 0; z-index: 1000; display: none;
       align-items: center; justify-content: center; padding: 24px;
@@ -367,15 +367,9 @@
       color: var(--muted); font-size: 16px; line-height: 1; padding: 0 2px;
     }
     .game-close:hover { color: #fff; }
-    .game-body { padding: 14px 16px 16px; display: grid; gap: 10px; justify-items: center; }
-    .game-hud {
-      display: flex; justify-content: space-between; width: 100%;
-      font-family: 'Press Start 2P', monospace; font-size: 10px; color: var(--muted);
-    }
-    .game-hud b { color: var(--text); font-weight: 400; }
-    .game-body canvas {
-      display: block; image-rendering: pixelated;
-      width: min(90vw, 70vh); height: auto;
-      border: 1px solid var(--border); border-radius: var(--radius);
-      background: var(--bg);
+    .game-body { padding: 0; display: block; }
+    .game-frame {
+      display: block; border: 0;
+      width: min(92vw, calc((90vh - 40px) * 1.6));
+      aspect-ratio: 16 / 10; background: #191919;
     }
