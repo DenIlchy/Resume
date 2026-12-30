@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#282828"/>
+  <rect x="8" y="8" width="384" height="484" fill="none" stroke="#3A79BB" stroke-width="2" stroke-dasharray="10 8"/>
+  <g fill="#585858">
+    <circle cx="200" cy="185" r="60"/>
+    <path d="M95 400c0-70 47-108 105-108s105 38 105 108z"/>
+  </g>
+  <text x="200" y="452" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="600" fill="#999">PHOTO PLACEHOLDER</text>
+  <text x="200" y="476" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#999">replace assets/Behind/photo.jpg</text>
+</svg>
